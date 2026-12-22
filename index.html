@@ -3,91 +3,68 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AREV — Espresso Bar, Yerevan</title>
-<meta name="claude:search" content="A one-page café website concept with a cinematic scroll animation: scrolling pours espresso and milk into a cup until a latte-art heart appears. Dark espresso tones, elegant serif type, menu, story and visit sections, English and Armenian versions.">
-<meta name="description" content="AREV espresso bar in Yerevan: hand-pulled espresso, silky milk and latte art.">
+<title>HANA — Ceremonial Matcha</title>
+<meta name="claude:search" content="A cinematic scroll website concept for a matcha brand: as you scroll, a blush-pink pouch bursts with green matcha powder, tips over and spills onto a stone ledge. Light cream design with elegant serif titles, ritual steps, shop cards and an origin story, in English and Armenian.">
 <link rel="icon" href="favicon.svg">
 <link rel="preload" href="fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="loader" id="loader"><div>AREV <span id="pct">0</span>%</div></div>
+<div class="loader" id="loader"><div>HANA <span id="pct">0</span>%</div></div>
 
 <header class="nav" id="nav">
-  <a href="#top" class="logo">AREV<small data-i="tag">ESPRESSO BAR</small></a>
-  <nav class="links"><a href="#story" data-i="n1">Story</a><a href="#menu" data-i="n2">Menu</a><a href="#visit" data-i="n3">Visit</a></nav>
-  <div class="lang"><button data-l="en" class="on">EN</button><button data-l="hy">ՀԱՅ</button></div>
+  <a href="#top" class="logo"><i></i>HANA</a>
+  <nav class="links"><a href="#ritual" data-i="n1">Ritual</a><a href="#shop" data-i="n2">Shop</a><a href="#origin" data-i="n3">Origin</a></nav>
+  <div class="right"><div class="lang"><button data-l="en" class="on">EN</button><button data-l="hy">ՀԱՅ</button></div><a class="shop" href="#shop" data-i="n4">Shop now</a></div>
 </header>
 
 <main id="top">
   <div class="film" id="film">
     <div class="stage">
-      <canvas id="cv"></canvas><div class="dim" id="dim"></div>
-      <div class="hero-t cap-h" data-a="0" data-b=".09"><h1>AREV</h1><p data-i="sub">espresso bar · Yerevan</p></div>
-      <div class="hint cap-h" data-a="0" data-b=".05"><span data-i="scroll">Scroll</span><i></i></div>
-      <div class="cap l" data-a=".14" data-b=".38"><div class="k" data-i="k1">01 — The shot</div><h2 data-i="h1">Twenty-five seconds of <em>patience</em></h2><p data-i="p1">Freshly ground beans, nine bars of pressure and a crema the color of caramel.</p></div>
-      <div class="cap r" data-a=".47" data-b=".62"><div class="k" data-i="k2">02 — The milk</div><h2 data-i="h2">Silk, <em>not foam</em></h2><p data-i="p2">Steamed to 60°C, smooth enough to draw with.</p></div>
-      <div class="cap l" data-a=".65" data-b=".84"><div class="k" data-i="k3">03 — The pour</div><h2 data-i="h3">Every cup ends with a <em>heart</em></h2><p data-i="p3">Our way of saying thank you for slowing down with us.</p></div>
-      <div class="cap r" data-a=".9" data-b="1.1"><div class="k">AREV</div><h2 data-i="h4">Slow coffee for <em>fast days</em></h2><p><a class="btn" href="#menu" data-i="see" style="margin-top:14px">See the menu</a></p></div>
-      <div class="bar" id="bar"></div>
+      <canvas id="cv"></canvas>
+      <div class="cap" data-a="0" data-b=".12"><div class="k" data-i="k0">Ceremonial matcha · Uji, Japan</div><h1 data-i="h0">Matcha, <em>in bloom.</em></h1><p data-i="p0">Shade-grown, stone-milled and packed by hand.</p></div>
+      <div class="cap" data-a=".17" data-b=".38"><div class="k" data-i="k1">The leaf</div><h2 data-i="h1">It begins with <em>the powder.</em></h2><p data-i="p1">Tencha leaves rest in the shade for three weeks before harvest. That is where the deep green comes from.</p></div>
+      <div class="cap" data-a=".44" data-b=".64"><div class="k" data-i="k2">The pouch</div><h2 data-i="h2">Sealed to protect <em>what matters.</em></h2><p data-i="p2">Light and air dull matcha fast. A foil-lined pouch keeps it bright until the very last spoon.</p></div>
+      <div class="cap" data-a=".7" data-b=".88"><div class="k" data-i="k3">The texture</div><h2 data-i="h3">Milled into something <em>almost weightless.</em></h2><p data-i="p3">Granite stones turn slowly, about forty grams an hour, so the powder stays cool and silky.</p></div>
+      <div class="cap" data-a=".92" data-b="1.2"><div class="k">HANA</div><h2 data-i="h4">Your daily <em>ritual</em>, in pink.</h2><a class="btn" href="#shop" data-i="b4">Shop matcha</a></div>
+      <div class="hint" data-a="0" data-b=".05"><span data-i="scroll">Scroll</span><i></i></div>
+      <div class="dots" id="dots"><span></span><span></span><span></span><span></span><span></span></div>
     </div>
   </div>
 
-  <section class="story" id="story">
+  <section id="ritual">
+    <div class="eyebrow rv" data-i="e1">The ritual</div>
+    <h2 class="big rv" data-i="t1">Three minutes, <em>one bowl.</em></h2>
+    <div class="ritual">
+      <div class="rv"><b data-i="r1">Sift</b><p data-i="r1t">Two bamboo scoops through a fine sieve. No lumps, ever.</p></div>
+      <div class="rv"><b data-i="r2">Whisk</b><p data-i="r2t">70 ml of water at 80°C. Whisk in a quick W until the foam is fine.</p></div>
+      <div class="rv"><b data-i="r3">Sip</b><p data-i="r3t">Drink it straight, or pour it over oat milk for a pink-and-green latte.</p></div>
+    </div>
+  </section>
+
+  <section id="shop" style="background:var(--bg2)">
+    <div class="eyebrow rv" data-i="e2">Shop</div>
+    <h2 class="big rv" data-i="t2">Pick your <em>green.</em></h2>
+    <div class="shopgrid">
+      <a class="card rv" href="#shop"><figure><img src="img/pouch.jpg" alt="Pink matcha pouch" loading="lazy"></figure><div class="t"><div><h3 data-i="s1">Ceremonial</h3><small data-i="s1t">30 g · for drinking straight</small></div><s>9 900 ֏</s></div></a>
+      <a class="card rv" href="#shop"><figure><img src="img/burst.jpg" alt="Matcha powder bursting from the pouch" loading="lazy"></figure><div class="t"><div><h3 data-i="s2">Daily latte</h3><small data-i="s2t">100 g · for milk and ice</small></div><s>12 500 ֏</s></div></a>
+      <a class="card rv" href="#shop"><figure><img src="img/spill.jpg" alt="Matcha powder spilled on stone" loading="lazy"></figure><div class="t"><div><h3 data-i="s3">Ritual set</h3><small data-i="s3t">matcha, bowl and bamboo whisk</small></div><s>24 000 ֏</s></div></a>
+    </div>
+  </section>
+
+  <section class="quote"><blockquote class="rv" data-i="q">Slow down for one bowl a day.</blockquote><cite class="rv">HANA</cite></section>
+
+  <section id="origin" class="split">
+    <figure class="rv"><img src="img/spill.jpg" alt="" loading="lazy"></figure>
     <div>
-      <div class="eyebrow rv" data-i="e1">Our story</div>
-      <h2 class="big rv" data-i="b1">A small bar with a <em>sunny</em> name</h2>
-      <p class="lead rv" data-i="l1">Arev means “sun” in Armenian. We roast in small batches, pull every shot by hand and keep the menu short, so each cup gets our full attention.</p>
-      <div class="facts rv"><div><b>25s</b><span data-i="f1">extraction</span></div><div><b>60°</b><span data-i="f2">milk</span></div><div><b>3</b><span data-i="f3">origins</span></div></div>
-    </div>
-    <figure class="rv"><img src="frames/d/099.jpg" alt="Latte with a heart, top view" loading="lazy"></figure>
-  </section>
-
-  <section id="menu">
-    <div class="menu-head">
-      <div><div class="eyebrow rv" data-i="e2">Menu</div><h2 class="big rv" data-i="b2">Short menu, <em>long mornings</em></h2></div>
-      <p class="lead rv" data-i="l2">Prices in Armenian dram. Oat milk is always free.</p>
-    </div>
-    <div class="cols">
-      <div class="rv">
-        <h3 data-i="c1">Coffee</h3>
-        <div class="item"><b>Espresso</b><i></i><s>900 ֏</s></div>
-        <div class="item"><b>Cortado</b><i></i><s>1 200 ֏</s></div>
-        <div class="item"><b>Cappuccino</b><i></i><s>1 400 ֏</s></div>
-        <div class="item"><b>Latte</b><i></i><s>1 500 ֏</s><small data-i="m1">our signature heart</small></div>
-        <div class="item"><b>Flat white</b><i></i><s>1 500 ֏</s></div>
-        <div class="item"><b>Raf</b><i></i><s>1 700 ֏</s><small data-i="m2">vanilla, cream, espresso</small></div>
-      </div>
-      <div class="rv">
-        <h3 data-i="c2">Cold &amp; more</h3>
-        <div class="item"><b>Iced latte</b><i></i><s>1 600 ֏</s></div>
-        <div class="item"><b>Espresso tonic</b><i></i><s>1 800 ֏</s></div>
-        <div class="item"><b data-i="m3">Armenian coffee</b><i></i><s>800 ֏</s><small data-i="m4">brewed in a jezve</small></div>
-        <div class="item"><b data-i="m5">Hot chocolate</b><i></i><s>1 400 ֏</s></div>
-        <h3 data-i="c3">Pastry</h3>
-        <div class="item"><b data-i="m6">Gata</b><i></i><s>900 ֏</s></div>
-        <div class="item"><b data-i="m7">Croissant</b><i></i><s>1 100 ֏</s></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="strip">
-    <div class="rv"><img src="frames/d/022.jpg" alt="" loading="lazy"></div>
-    <div class="rv"><img src="frames/d/040.jpg" alt="" loading="lazy"></div>
-    <div class="rv"><img src="frames/d/080.jpg" alt="" loading="lazy"></div>
-  </section>
-
-  <section class="visit" id="visit">
-    <div class="eyebrow rv" data-i="e3">Visit</div>
-    <h2 class="big rv" data-i="b3">Come for one cup. <em>Stay for two.</em></h2>
-    <div class="vgrid rv">
-      <div><h4 data-i="v1">Where</h4><p data-i="v1t">Kentron, Yerevan</p></div>
-      <div><h4 data-i="v2">When</h4><p data-i="v2t">Daily 08:00 – 22:00</p></div>
-      <div><h4 data-i="v3">Laptops</h4><p data-i="v3t">Welcome until 18:00</p></div>
+      <div class="eyebrow rv" data-i="e3">Origin</div>
+      <h2 class="big rv" data-i="t3">From Uji, <em>with care.</em></h2>
+      <p class="lead rv" data-i="l3">We work with one family farm south of Kyoto. First-flush leaves only, milled to order and shipped to Yerevan within a month.</p>
+      <div class="facts rv"><div><b>21</b><span data-i="f1">days in shade</span></div><div><b>40 g</b><span data-i="f2">milled per hour</span></div><div><b>1</b><span data-i="f3">family farm</span></div></div>
     </div>
   </section>
 </main>
-<footer><span>© 2026 AREV Espresso Bar</span><span data-i="cc">Design concept</span></footer>
+<footer><span>© 2026 HANA Matcha</span><span data-i="cc">Design concept</span></footer>
 <script src="app.js"></script>
 </body>
 </html>
