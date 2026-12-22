@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AREV — Espresso Bar, Yerevan</title>
+<meta name="claude:search" content="A one-page café website concept with a cinematic scroll animation: scrolling pours espresso and milk into a cup until a latte-art heart appears. Dark espresso tones, elegant serif type, menu, story and visit sections, English and Armenian versions.">
+<meta name="description" content="AREV espresso bar in Yerevan: hand-pulled espresso, silky milk and latte art.">
+<link rel="icon" href="favicon.svg">
+<link rel="preload" href="fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="loader" id="loader"><div>AREV <span id="pct">0</span>%</div></div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="logo">AREV<small data-i="tag">ESPRESSO BAR</small></a>
+  <nav class="links"><a href="#story" data-i="n1">Story</a><a href="#menu" data-i="n2">Menu</a><a href="#visit" data-i="n3">Visit</a></nav>
+  <div class="lang"><button data-l="en" class="on">EN</button><button data-l="hy">ՀԱՅ</button></div>
+</header>
+
+<main id="top">
+  <div class="film" id="film">
+    <div class="stage">
+      <canvas id="cv"></canvas><div class="dim" id="dim"></div>
+      <div class="hero-t cap-h" data-a="0" data-b=".09"><h1>AREV</h1><p data-i="sub">espresso bar · Yerevan</p></div>
+      <div class="hint cap-h" data-a="0" data-b=".05"><span data-i="scroll">Scroll</span><i></i></div>
+      <div class="cap l" data-a=".14" data-b=".38"><div class="k" data-i="k1">01 — The shot</div><h2 data-i="h1">Twenty-five seconds of <em>patience</em></h2><p data-i="p1">Freshly ground beans, nine bars of pressure and a crema the color of caramel.</p></div>
+      <div class="cap r" data-a=".47" data-b=".62"><div class="k" data-i="k2">02 — The milk</div><h2 data-i="h2">Silk, <em>not foam</em></h2><p data-i="p2">Steamed to 60°C, smooth enough to draw with.</p></div>
+      <div class="cap l" data-a=".65" data-b=".84"><div class="k" data-i="k3">03 — The pour</div><h2 data-i="h3">Every cup ends with a <em>heart</em></h2><p data-i="p3">Our way of saying thank you for slowing down with us.</p></div>
+      <div class="cap r" data-a=".9" data-b="1.1"><div class="k">AREV</div><h2 data-i="h4">Slow coffee for <em>fast days</em></h2><p><a class="btn" href="#menu" data-i="see" style="margin-top:14px">See the menu</a></p></div>
+      <div class="bar" id="bar"></div>
+    </div>
+  </div>
+
+  <section class="story" id="story">
+    <div>
+      <div class="eyebrow rv" data-i="e1">Our story</div>
+      <h2 class="big rv" data-i="b1">A small bar with a <em>sunny</em> name</h2>
+      <p class="lead rv" data-i="l1">Arev means “sun” in Armenian. We roast in small batches, pull every shot by hand and keep the menu short, so each cup gets our full attention.</p>
+      <div class="facts rv"><div><b>25s</b><span data-i="f1">extraction</span></div><div><b>60°</b><span data-i="f2">milk</span></div><div><b>3</b><span data-i="f3">origins</span></div></div>
+    </div>
+    <figure class="rv"><img src="frames/d/099.jpg" alt="Latte with a heart, top view" loading="lazy"></figure>
+  </section>
+
+  <section id="menu">
+    <div class="menu-head">
+      <div><div class="eyebrow rv" data-i="e2">Menu</div><h2 class="big rv" data-i="b2">Short menu, <em>long mornings</em></h2></div>
+      <p class="lead rv" data-i="l2">Prices in Armenian dram. Oat milk is always free.</p>
+    </div>
+    <div class="cols">
+      <div class="rv">
+        <h3 data-i="c1">Coffee</h3>
+        <div class="item"><b>Espresso</b><i></i><s>900 ֏</s></div>
+        <div class="item"><b>Cortado</b><i></i><s>1 200 ֏</s></div>
+        <div class="item"><b>Cappuccino</b><i></i><s>1 400 ֏</s></div>
+        <div class="item"><b>Latte</b><i></i><s>1 500 ֏</s><small data-i="m1">our signature heart</small></div>
+        <div class="item"><b>Flat white</b><i></i><s>1 500 ֏</s></div>
+        <div class="item"><b>Raf</b><i></i><s>1 700 ֏</s><small data-i="m2">vanilla, cream, espresso</small></div>
+      </div>
+      <div class="rv">
+        <h3 data-i="c2">Cold &amp; more</h3>
+        <div class="item"><b>Iced latte</b><i></i><s>1 600 ֏</s></div>
+        <div class="item"><b>Espresso tonic</b><i></i><s>1 800 ֏</s></div>
+        <div class="item"><b data-i="m3">Armenian coffee</b><i></i><s>800 ֏</s><small data-i="m4">brewed in a jezve</small></div>
+        <div class="item"><b data-i="m5">Hot chocolate</b><i></i><s>1 400 ֏</s></div>
+        <h3 data-i="c3">Pastry</h3>
+        <div class="item"><b data-i="m6">Gata</b><i></i><s>900 ֏</s></div>
+        <div class="item"><b data-i="m7">Croissant</b><i></i><s>1 100 ֏</s></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip">
+    <div class="rv"><img src="frames/d/022.jpg" alt="" loading="lazy"></div>
+    <div class="rv"><img src="frames/d/040.jpg" alt="" loading="lazy"></div>
+    <div class="rv"><img src="frames/d/080.jpg" alt="" loading="lazy"></div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="eyebrow rv" data-i="e3">Visit</div>
+    <h2 class="big rv" data-i="b3">Come for one cup. <em>Stay for two.</em></h2>
+    <div class="vgrid rv">
+      <div><h4 data-i="v1">Where</h4><p data-i="v1t">Kentron, Yerevan</p></div>
+      <div><h4 data-i="v2">When</h4><p data-i="v2t">Daily 08:00 – 22:00</p></div>
+      <div><h4 data-i="v3">Laptops</h4><p data-i="v3t">Welcome until 18:00</p></div>
+    </div>
+  </section>
+</main>
+<footer><span>© 2026 AREV Espresso Bar</span><span data-i="cc">Design concept</span></footer>
+<script src="app.js"></script>
+</body>
+</html>
